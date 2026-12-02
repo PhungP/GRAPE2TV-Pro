@@ -882,7 +882,7 @@ export default function App() {
                     {diag && <pre className="mt-2 whitespace-pre-wrap break-words border border-white/10 bg-black/30 p-2 font-sans text-[10px] leading-snug" style={{ borderRadius: rad(10) }}>{diag}</pre>}
                     <p className="mb-1 mt-3 flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--muted)]"><Info size={12} /> Về ứng dụng</p>
                     <div className="space-y-1 text-[11px]">
-                      {([["Tên", "GRAPE2TV Pro"], ["Phiên bản", CURRENT_VERSION], ["Gói", PACKAGE_NAME], ["Kho cập nhật", REPO]] as const).map(([k, v]) => (
+                      {([["Tên", "GRAPE2TV Pro"], ["Phiên bản", CURRENT_VERSION], ["Gói", PACKAGE_NAME], ["Kho cập nhật", REPO], ["Nhà phát triển", "Phan Kim Phụng"], ["Bản quyền", "© 2026 Phan Kim Phụng. All rights reserved."]] as const).map(([k, v]) => (
                         <p key={k} className="flex justify-between gap-2"><span className="text-[var(--muted)]">{k}</span><span className="text-right font-semibold [overflow-wrap:anywhere]">{v}</span></p>
                       ))}
                     </div>

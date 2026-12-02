@@ -43,3 +43,7 @@ D-pad di chuyển giữa ô; OK mở/chọn; Back đóng Cài đặt/thoát ch�
 
 ## Tích hợp GRAPE2Play
 Xem `GRAPE2Play_TichHop_Launcher.md`.
+
+---
+
+Bản quyền © 2026 Phan Kim Phụng. Bảo lưu mọi quyền (xem [LICENSE](LICENSE)). GitHub: https://github.com/PhungP
